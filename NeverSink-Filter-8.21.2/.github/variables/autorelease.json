@@ -1,0 +1,16 @@
+{
+  "variables": [
+    {
+      "name": "prefix",
+      "value": "NeverSink's PoE Filter - version "
+    },
+    {
+      "name": "version",
+      "value": "8.21.2"
+    },
+    {
+      "name": "suffix",
+      "value": "BaseType + Economy Update"
+    }
+  ]
+}
