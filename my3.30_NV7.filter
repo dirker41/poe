@@ -270,16 +270,15 @@ Show # %H6 $type->gold $tier->stack2 !gold_large
 	PlayEffect Orange Temp
 	MinimapIcon 1 White Cross
 
-Show # %H5 $type->gold $tier->stack1 !gold_medium
+Hide # %H5 $type->gold $tier->stack1 !gold_medium
 	StackSize >= 150
 	BaseType == "Gold"
 	SetFontSize 40
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
 	SetBackgroundColor 20 20 0 255
-	MinimapIcon 2 Grey Cross
 
-Show # %H5 $type->gold $tier->stacklvl1 !gold_medium
+Hide # %H5 $type->gold $tier->stacklvl1 !gold_medium
 	StackSize >= 50
 	BaseType == "Gold"
 	AreaLevel <= 68
@@ -287,7 +286,6 @@ Show # %H5 $type->gold $tier->stacklvl1 !gold_medium
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
 	SetBackgroundColor 20 20 0 255
-	MinimapIcon 2 Grey Cross
 
 Hide # %H4 $type->gold $tier->anyother !gold_small
 	BaseType == "Gold"
@@ -6904,6 +6902,9 @@ Show # %H8 $type->fragments $tier->t2 !fragments_a
 	PlayEffect Red
 	MinimapIcon 0 Red Hexagon
 
+############## Bryant NV7 filter ########
+
+
 Hide # %HS5 $type->fragments $tier->t3 !fragments_b
 	Class == "Map Fragments" "Misc Map Items"
 	StackSize < 10
@@ -6922,6 +6923,93 @@ Hide # %HS5 $type->fragments $tier->t3 !fragments_b
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 180 0 255 255
 
+Show # %DS4 $type->currency->stackedsupplieshigh $tier->t1 !currency_d
+	StackSize >= 30
+	Class == "Stackable Currency"
+	BaseType == "Orb of Transmutation"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 213 159 0 255
+
+Hide # %DS4 $type->currency->stackedsupplieshigh $tier->t1 !currency_d
+	StackSize < 29
+	Class == "Stackable Currency"
+	BaseType == "Orb of Transmutation"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 213 159 0 255
+
+Show # %DS4 $type->currency->stackedsupplieslow $tier->t1 !currency_e
+	StackSize >= 10
+	Class == "Stackable Currency"
+	BaseType == "Orb of Augmentation"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 210 178 135 255
+
+Show # %DS4 $type->currency->stackedsuppliesportal $tier->t1 !currency_portalstack
+	StackSize >= 5
+	Class == "Stackable Currency"
+	BaseType == "Portal Scroll"
+	SetFontSize 45
+	SetBorderColor 60 100 200 255
+	SetBackgroundColor 5 8 40 255
+
+Show # %DS4 $type->currency->stackedsuppliesportal $tier->t1 !currency_portalstack
+	StackSize >= 3
+	Class == "Stackable Currency"
+	BaseType == "Vaal Orb"
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 210 178 135 255
+
+Hide # %D6 $type->currency->stackedsix $tier->t4 !currency_c
+	StackSize < 15
+	Class == "Stackable Currency"
+	BaseType == "Orb of Fusing"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 249 150 25 255
+	PlayAlertSound 2 300
+	PlayEffect White
+	MinimapIcon 2 White Circle
+
+Hide # %H6 $type->currency $tier->t4chaos !currency_c
+	StackSize < 2
+	Class == "Stackable Currency"
+	BaseType == "Exalted Orb" 
+
+Hide # %H6 $type->currency $tier->t4chaos !currency_c
+	StackSize < 2
+	Class == "Stackable Currency"
+	BaseType == "Chaos Orb" 
+
+Hide # %H6 $type->currency $tier->t4chaos !currency_c
+	StackSize < 2
+	Class == "Stackable Currency"
+	BaseType ==  "Orb of Regret" 
+
+Hide # %H6 $type->currency $tier->t4chaos !currency_c
+	StackSize < 3
+	Class == "Stackable Currency"
+	BaseType ==  "Orb of Scouring" 
+
+Hide # %H6 $type->currency $tier->t4chaos !currency_c
+	StackSize < 15
+	Class == "Stackable Currency"
+	BaseType ==  "Orb of Alteration" 
+
+Hide # %H6 $type->currency $tier->t4chaos !currency_c
+	Class == "Stackable Currency"
+	BaseType ==  "Instilling Orb" "Orb of Alchemy"
+
+#Instilling Orb #Orb of Alchemy
+
+############## Bryant NV7 filter end ########
 
 Show # %HS5 $type->fragments $tier->t3 !fragments_b
 	Class == "Map Fragments" "Misc Map Items"
@@ -7279,14 +7367,14 @@ Hide # %H4 $type->currency->deadmansulphur $tier->t6 !currency_e
 #------------------------------------
 # !! Waypoint c9.currency.stacked.all : "Tierlist - Currency - Endgame Stacked" : "Currency and Currency-Likes"
 
-Show # %DS4 $type->currency->stackedsupplieshigh $tier->t1 !currency_d
-	StackSize >= 30
-	Class == "Stackable Currency"
-	BaseType == "Orb of Transmutation"
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 213 159 0 255
+#Show # %DS4 $type->currency->stackedsupplieshigh $tier->t1 !currency_d
+#	StackSize >= 10
+#	Class == "Stackable Currency"
+#	BaseType == "Orb of Transmutation"
+#	SetFontSize 45
+#	SetTextColor 0 0 0 255
+#	SetBorderColor 0 0 0 255
+#	SetBackgroundColor 213 159 0 255
 
 #Show # %DS3 $type->currency->stackedsupplieshigh $tier->t2 !currency_supply1
 #	StackSize >= 5
@@ -7310,14 +7398,14 @@ Show # %DS4 $type->currency->stackedsupplieshigh $tier->t1 !currency_d
 #   [3702] Supplies: Low Stacking
 #------------------------------------
 
-Show # %DS4 $type->currency->stackedsupplieslow $tier->t1 !currency_e
-	StackSize >= 10
-	Class == "Stackable Currency"
-	BaseType == "Orb of Augmentation"
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 210 178 135 255
+#Show # %DS4 $type->currency->stackedsupplieslow $tier->t1 !currency_e
+#	StackSize >= 10
+#	Class == "Stackable Currency"
+#	BaseType == "Orb of Augmentation"
+#	SetFontSize 45
+#	SetTextColor 0 0 0 255
+#	SetBorderColor 0 0 0 255
+#	SetBackgroundColor 210 178 135 255
 
 #Show # %DS3 $type->currency->stackedsupplieslow $tier->t2 !currency_supply1
 #	StackSize >= 5
@@ -7341,13 +7429,13 @@ Show # %DS4 $type->currency->stackedsupplieslow $tier->t1 !currency_e
 #   [3703] Supplies: Portal Stacking
 #------------------------------------
 
-Show # %DS4 $type->currency->stackedsuppliesportal $tier->t1 !currency_portalstack
-	StackSize >= 5
-	Class == "Stackable Currency"
-	BaseType == "Portal Scroll"
-	SetFontSize 45
-	SetBorderColor 60 100 200 255
-	SetBackgroundColor 5 8 40 255
+#Show # %DS4 $type->currency->stackedsuppliesportal $tier->t1 !currency_portalstack
+#	StackSize >= 10
+#	Class == "Stackable Currency"
+#	BaseType == "Portal Scroll"
+#	SetFontSize 45
+#	SetBorderColor 60 100 200 255
+#	SetBackgroundColor 5 8 40 255
 
 #Show # %D3 $type->currency->stackedsuppliesportal $tier->t2 !currency_portalstack
 #	StackSize >= 5
@@ -7433,34 +7521,10 @@ Show # %D7 $type->currency->stackedsix $tier->t3 !currency_b
 	PlayEffect Yellow
 	MinimapIcon 1 Yellow Circle
 
-Hide # %D6 $type->currency->stackedsix $tier->t4 !currency_c
-	StackSize < 15
-	Class == "Stackable Currency"
-	BaseType == "Orb of Fusing"
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 249 150 25 255
-	PlayAlertSound 2 300
-	PlayEffect White
-	MinimapIcon 2 White Circle
-
-Show # %D6 $type->currency->stackedsix $tier->t4 !currency_c
-	StackSize >= 8
-	Class == "Stackable Currency"
-	BaseType == "Orb of Fusing"
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 249 150 25 255
-	PlayAlertSound 2 300
-	PlayEffect White
-	MinimapIcon 2 White Circle
-
 Show # %D6 $type->currency->stackedsix $tier->t4 !currency_c
 	StackSize >= 6
 	Class == "Stackable Currency"
-	BaseType == "Blacksmith's Whetstone" 
+	BaseType == "Abrasive Catalyst" "Astragali" "Blacksmith's Whetstone" "Imbued Catalyst" "Intrinsic Catalyst" "Lesser Eldritch Ember" "Lesser Eldritch Ichor" "Noxious Catalyst" "Orb of Alchemy" "Orb of Alteration" "Orb of Fusing" "Orb of Unmaking" "Regal Orb" "Scrap Metal" "Turbulent Catalyst"
 	SetFontSize 45
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
@@ -7469,95 +7533,14 @@ Show # %D6 $type->currency->stackedsix $tier->t4 !currency_c
 	PlayEffect White
 	MinimapIcon 2 White Circle
 
-Hide # %D6 $type->currency->stackedsix $tier->t4 !currency_c
-	StackSize < 6
-	Class == "Stackable Currency"
-	BaseType == "Blacksmith's Whetstone" 
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 249 150 25 255
-	PlayAlertSound 2 300
-	PlayEffect White
-	MinimapIcon 2 White Circle
-
-Show # %D6 $type->currency->stackedsix $tier->t4 !currency_c
-	StackSize >= 10
-	Class == "Stackable Currency"
-	BaseType == "Orb of Alchemy"
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 249 150 25 255
-	PlayAlertSound 2 300
-	PlayEffect White
-	MinimapIcon 2 White Circle
-
-Hide # %D6 $type->currency->stackedsix $tier->t4 !currency_c
-	StackSize < 10
-	Class == "Stackable Currency"
-	BaseType == "Orb of Alchemy"
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 249 150 25 255
-	PlayAlertSound 2 300
-	PlayEffect White
-	MinimapIcon 2 White Circle
-
-Hide # %D6 $type->currency->stackedsix $tier->t4 !currency_c
-	StackSize < 19
-	Class == "Stackable Currency"
-	BaseType == "Orb of Alteration" 
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 249 150 25 255
-	PlayAlertSound 2 300
-	PlayEffect White
-	MinimapIcon 2 White Circle
-
-Hide # %D5 $type->currency->stackedthree $tier->t4 !currency_c
-	StackSize < 15
-	Class == "Stackable Currency"
-	BaseType == "Orb of Unmaking"
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 249 150 25 255
-	PlayAlertSound 2 300
-	PlayEffect White
-	MinimapIcon 2 White Circle
-
-Show # %D6 $type->currency->stackedsix $tier->t4 !currency_c
-	StackSize >= 6
-	Class == "Stackable Currency"
-	BaseType == "Abrasive Catalyst" "Astragali" "Blacksmith's Whetstone" "Imbued Catalyst" "Intrinsic Catalyst" "Lesser Eldritch Ember" "Lesser Eldritch Ichor" "Noxious Catalyst" "Orb of Alchemy" "Orb of Alteration" "Orb of Unmaking" "Regal Orb" "Scrap Metal" "Turbulent Catalyst"
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 249 150 25 255
-	PlayAlertSound 2 300
-	PlayEffect White
-	MinimapIcon 2 White Circle
-
-Show # %DS4 $type->currency->stackedsix $tier->t5 !currency_d
-	StackSize >= 6
-	Class == "Stackable Currency"
-	BaseType == "Armourer's Scrap" "Blessed Orb" "Instilling Orb"
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 213 159 0 255
-
-Hide # %DS4 $type->currency->stackedsix $tier->t5 !currency_d
-	StackSize < 6
-	Class == "Stackable Currency"
-	BaseType == "Armourer's Scrap" "Blessed Orb" "Instilling Orb"
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 213 159 0 255
+#Show # %DS4 $type->currency->stackedsix $tier->t5 !currency_d
+#	StackSize >= 6
+#	Class == "Stackable Currency"
+#	BaseType == "Armourer's Scrap" "Blessed Orb" "Instilling Orb" "Jeweller's Orb"
+#	SetFontSize 45
+#	SetTextColor 0 0 0 255
+#	SetBorderColor 0 0 0 255
+#	SetBackgroundColor 213 159 0 255
 
 #Show # %DS3 $type->currency->stackedsix $tier->t6 !currency_e
 #	StackSize >= 6
@@ -7616,70 +7599,26 @@ Show # %D7 $type->currency->stackedthree $tier->t3 !currency_b
 	PlayEffect Yellow
 	MinimapIcon 1 Yellow Circle
 
-Hide # %D7 $type->currency->stackedthree $tier->t3 !currency_b
-	StackSize < 3
-	Class == "Stackable Currency"
-	BaseType == "Chromatic Orb" 
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 240 90 35 255
-	PlayAlertSound 2 300
-	PlayEffect Yellow
-	MinimapIcon 1 Yellow Circle
+#Show # %D5 $type->currency->stackedthree $tier->t4 !currency_c
+#	StackSize >= 3
+#	Class == "Stackable Currency"
+#	BaseType == "Abrasive Catalyst" "Accelerating Catalyst" "Glassblower's Bauble" "Greater Eldritch Ichor" "Imbued Catalyst" "Intrinsic Catalyst" "Lesser Eldritch Ember" "Noxious Catalyst" "Orb of Chance" "Orb of Regret" "Orb of Scouring" "Orb of Unmaking" "Scrap Metal" "Turbulent Catalyst" "Vaal Orb"
+#	SetFontSize 45
+#	SetTextColor 0 0 0 255
+#	SetBorderColor 0 0 0 255
+#	SetBackgroundColor 249 150 25 255
+#	PlayAlertSound 2 300
+#	PlayEffect White
+#	MinimapIcon 2 White Circle
 
-Show # %D5 $type->currency->stackedthree $tier->t4 !currency_c
-	StackSize >= 3
-	Class == "Stackable Currency"
-	BaseType == "Abrasive Catalyst" "Accelerating Catalyst" "Glassblower's Bauble" "Greater Eldritch Ichor" "Imbued Catalyst" "Intrinsic Catalyst" "Lesser Eldritch Ember" "Noxious Catalyst" "Orb of Chance" "Orb of Regret" "Orb of Scouring" "Orb of Unmaking" "Scrap Metal" "Turbulent Catalyst" "Vaal Orb"
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 249 150 25 255
-	PlayAlertSound 2 300
-	PlayEffect White
-	MinimapIcon 2 White Circle
-
-Show # %D5 $type->currency->stackedthree $tier->t4 !currency_c
-	StackSize >= 2
-	Class == "Stackable Currency"
-	BaseType == "Orb of Scouring"
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 249 150 25 255
-	PlayAlertSound 2 300
-	PlayEffect White
-	MinimapIcon 2 White Circle
-
-Hide # %D5 $type->currency->stackedthree $tier->t4 !currency_c
-	StackSize < 2
-	Class == "Stackable Currency"
-	BaseType == "Orb of Scouring"
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 249 150 25 255
-	PlayAlertSound 2 300
-	PlayEffect White
-	MinimapIcon 2 White Circle
-
-Hide # %DS4 $type->currency->stackedthree $tier->t5 !currency_d
-	Class == "Stackable Currency"
-	BaseType == "Jeweller's Orb"
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 213 159 0 255
-
-Show # %DS4 $type->currency->stackedthree $tier->t5 !currency_d
-	StackSize >= 3
-	Class == "Stackable Currency"
-	BaseType == "Astragali" "Blacksmith's Whetstone" "Blessed Orb" "Instilling Orb" "Jeweller's Orb" "Lesser Eldritch Ichor" "Orb of Alchemy" "Orb of Alteration" "Regal Orb"
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 213 159 0 255
+#Show # %DS4 $type->currency->stackedthree $tier->t5 !currency_d
+#	StackSize >= 3
+#	Class == "Stackable Currency"
+#	BaseType == "Astragali" "Blacksmith's Whetstone" "Blessed Orb" "Instilling Orb" "Jeweller's Orb" "Lesser Eldritch Ichor" "Orb of Alchemy" "Orb of Alteration" "Orb of Fusing" "Regal Orb"
+#	SetFontSize 45
+#	SetTextColor 0 0 0 255
+#	SetBorderColor 0 0 0 255
+#	SetBackgroundColor 213 159 0 255
 
 #Show # %DS3 $type->currency->stackedthree $tier->t6 !currency_e
 #	StackSize >= 3
@@ -7774,30 +7713,6 @@ Show # %H7 $type->currency $tier->t3annul !currency_b
 	PlayEffect Yellow
 	MinimapIcon 1 Yellow Circle
 
-
-Hide # %H6 $type->currency $tier->t4chaos !currency_c
-	Class == "Stackable Currency"
-	BaseType == "Chaos Orb" 
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 249 150 25 255
-	PlayAlertSound 2 300
-	PlayEffect White
-	MinimapIcon 2 White Circle
-
-
-Hide # %H6 $type->currency $tier->t4chaos !currency_c
-	Class == "Stackable Currency"
-	BaseType ==  "Orb of Regret" 
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 249 150 25 255
-	PlayAlertSound 2 300
-	PlayEffect White
-	MinimapIcon 2 White Circle
-
 Show # %H6 $type->currency $tier->t4chaos !currency_c
 	Class == "Stackable Currency"
 	BaseType == "Accelerating Catalyst" "Burial Medallion" "Chaos Orb" "Chaotic Astrolabe" "Chromatic Orb" "Eldritch Exalted Orb" "Enkindling Orb" "Exalted Orb" "Exotic Coinage" "Foulborn Orb of Augmentation" "Foulborn Regal Orb" "Gemcutter's Prism" "Grand Eldritch Ichor" "Grasping Astrolabe" "Greater Eldritch Ember" "Imperial Enshrouding Crystal" "Instilling Orb" "Karui Enshrouding Crystal" "Orb of Intention" "Orb of Regret" "Orb of Scouring" "Ritual Splinter" "Runic Astrolabe" "Tainted Armourer's Scrap" "Tainted Blacksmith's Whetstone" "Tainted Jeweller's Orb" "Tempering Catalyst" "Unstable Catalyst" "Vaal Enshrouding Crystal"
@@ -7819,7 +7734,7 @@ Hide # %H4 $type->currency $tier->t5alchemy !currency_d
 
 Hide # %H3 $type->currency $tier->t6chrom !currency_e
 	Class == "Stackable Currency"
-	BaseType == "Armourer's Scrap" "Astragali" "Lesser Eldritch Ichor" "Orb of Alchemy" "Orb of Alteration"
+	BaseType == "Armourer's Scrap" "Astragali" "Lesser Eldritch Ichor" "Orb of Alchemy" "Orb of Alteration" "Orb of Fusing"
 	SetFontSize 45
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
@@ -8089,13 +8004,6 @@ Show # %HS5 $type->currency->oil $tier->t3 !currency_b
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 240 90 35 255
-Show # %HS4 $type->currency->oil $tier->t4 !currency_c
-	Class == "Stackable Currency"
-	BaseType == "Crimson Oil"
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 249 150 25 255
 
 Hide # %HS4 $type->currency->oil $tier->t4 !currency_c
 	Class == "Stackable Currency"
