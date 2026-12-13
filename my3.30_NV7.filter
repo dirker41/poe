@@ -2200,33 +2200,33 @@ Show # %D9 $type->crafting->qualityperfection $tier->qualchancing !exotics_t1
 	PlayEffect Blue
 	MinimapIcon 0 Blue Diamond
 
-Show # %D9 $type->crafting->qualityperfection $tier->armors1q1 !exotics_t1
-	Mirrored False
-	Corrupted False
-	Quality >= 28
-	Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
-	BaseType == "Apothecary's Gloves" "Archon Kite Shield" "Bone Helmet" "Cardinal Round Shield" "Colossal Tower Shield" "Conquest Lamellar" "Crusader Buckler" "Divine Crown" "Ezomyte Tower Shield" "Fingerless Silk Gloves" "Fossilised Spirit Shield" "Fugitive Boots" "Giantslayer Helmet" "Gripped Gloves" "Harmonic Spirit Shield" "Haunted Bascinet" "Lacquered Buckler" "Leviathan Gauntlets" "Leviathan Greaves" "Lich's Circlet" "Majestic Pelt" "Mirrored Spiked Shield" "Necrotic Armour" "Paladin Boots" "Paladin Gloves" "Phantom Boots" "Phantom Mitts" "Royal Plate" "Sacred Chainmail" "Sacrificial Garb" "Spiked Gloves" "Supreme Spiked Shield" "Syndicate's Garb" "Titanium Spirit Shield" "Torturer's Mask" "Twilight Regalia" "Two-Toned Boots" "Velour Boots" "Velour Gloves" "Warlock Boots" "Warlock Gloves" "Wyvernscale Boots" "Wyvernscale Gauntlets"
-	SetFontSize 45
-	SetTextColor 0 240 190 255
-	SetBorderColor 0 240 190 255
-	SetBackgroundColor 0 75 30 255
-	PlayAlertSound 3 300
-	PlayEffect Blue
-	MinimapIcon 0 Blue Diamond
+#Show # %D9 $type->crafting->qualityperfection $tier->armors1q1 !exotics_t1
+#	Mirrored False
+#	Corrupted False
+#	Quality >= 28
+#	Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+#	BaseType == "Apothecary's Gloves" "Archon Kite Shield" "Bone Helmet" "Cardinal Round Shield" "Colossal Tower Shield" "Conquest Lamellar" "Crusader Buckler" "Divine Crown" "Ezomyte Tower Shield" "Fingerless Silk Gloves" "Fossilised Spirit Shield" "Fugitive Boots" "Giantslayer Helmet" "Gripped Gloves" "Harmonic Spirit Shield" "Haunted Bascinet" "Lacquered Buckler" "Leviathan Gauntlets" "Leviathan Greaves" "Lich's Circlet" "Majestic Pelt" "Mirrored Spiked Shield" "Necrotic Armour" "Paladin Boots" "Paladin Gloves" "Phantom Boots" "Phantom Mitts" "Royal Plate" "Sacred Chainmail" "Sacrificial Garb" "Spiked Gloves" "Supreme Spiked Shield" "Syndicate's Garb" "Titanium Spirit Shield" "Torturer's Mask" "Twilight Regalia" "Two-Toned Boots" "Velour Boots" "Velour Gloves" "Warlock Boots" "Warlock Gloves" "Wyvernscale Boots" "Wyvernscale Gauntlets"
+#	SetFontSize 45
+#	SetTextColor 0 240 190 255
+#	SetBorderColor 0 240 190 255
+#	SetBackgroundColor 0 75 30 255
+#	PlayAlertSound 3 300
+#	PlayEffect Blue
+#	MinimapIcon 0 Blue Diamond
 
-Show # %D8 $type->crafting->qualityperfection $tier->armors1q2 !exotics_t2
-	Mirrored False
-	Corrupted False
-	Quality >= 24
-	Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
-	BaseType == "Apothecary's Gloves" "Archon Kite Shield" "Bone Helmet" "Cardinal Round Shield" "Colossal Tower Shield" "Conquest Lamellar" "Crusader Buckler" "Divine Crown" "Ezomyte Tower Shield" "Fingerless Silk Gloves" "Fossilised Spirit Shield" "Fugitive Boots" "Giantslayer Helmet" "Gripped Gloves" "Harmonic Spirit Shield" "Haunted Bascinet" "Lacquered Buckler" "Leviathan Gauntlets" "Leviathan Greaves" "Lich's Circlet" "Majestic Pelt" "Mirrored Spiked Shield" "Necrotic Armour" "Paladin Boots" "Paladin Gloves" "Phantom Boots" "Phantom Mitts" "Royal Plate" "Sacred Chainmail" "Sacrificial Garb" "Spiked Gloves" "Supreme Spiked Shield" "Syndicate's Garb" "Titanium Spirit Shield" "Torturer's Mask" "Twilight Regalia" "Two-Toned Boots" "Velour Boots" "Velour Gloves" "Warlock Boots" "Warlock Gloves" "Wyvernscale Boots" "Wyvernscale Gauntlets"
-	SetFontSize 45
-	SetTextColor 0 240 190 255
-	SetBorderColor 0 240 190 255
-	SetBackgroundColor 20 20 0 255
-	PlayAlertSound 3 300
-	PlayEffect Blue
-	MinimapIcon 1 Blue Diamond
+#Show # %D8 $type->crafting->qualityperfection $tier->armors1q2 !exotics_t2
+#	Mirrored False
+#	Corrupted False
+#	Quality >= 24
+#	Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+#	BaseType == "Apothecary's Gloves" "Archon Kite Shield" "Bone Helmet" "Cardinal Round Shield" "Colossal Tower Shield" "Conquest Lamellar" "Crusader Buckler" "Divine Crown" "Ezomyte Tower Shield" "Fingerless Silk Gloves" "Fossilised Spirit Shield" "Fugitive Boots" "Giantslayer Helmet" "Gripped Gloves" "Harmonic Spirit Shield" "Haunted Bascinet" "Lacquered Buckler" "Leviathan Gauntlets" "Leviathan Greaves" "Lich's Circlet" "Majestic Pelt" "Mirrored Spiked Shield" "Necrotic Armour" "Paladin Boots" "Paladin Gloves" "Phantom Boots" "Phantom Mitts" "Royal Plate" "Sacred Chainmail" "Sacrificial Garb" "Spiked Gloves" "Supreme Spiked Shield" "Syndicate's Garb" "Titanium Spirit Shield" "Torturer's Mask" "Twilight Regalia" "Two-Toned Boots" "Velour Boots" "Velour Gloves" "Warlock Boots" "Warlock Gloves" "Wyvernscale Boots" "Wyvernscale Gauntlets"
+#	SetFontSize 45
+#	SetTextColor 0 240 190 255
+#	SetBorderColor 0 240 190 255
+#	SetBackgroundColor 20 20 0 255
+#	PlayAlertSound 3 300
+#	PlayEffect Blue
+#	MinimapIcon 1 Blue Diamond
 
 Show # %D9 $type->crafting->qualityperfection $tier->weapont1q1 !exotics_t1
 	Mirrored False
@@ -2339,18 +2339,18 @@ Show # %D7 $type->crafting->qualityperfection $tier->weapont2q2 !exotics_t2
 #------------------------------------
 # !! Waypoint c3.gear.itemtiered.all : "High Unid-ItemTier bases" : "UnidItem Tiers, Rares, Crafting bases, Veiled items"
 
-Show # %D6 $type->gear->tiered $tier->t5r1 !exotics_t1
-	UnidentifiedItemTier >= 5
-	ItemLevel >= 68
-	Rarity Rare
-	BaseType == "Agate Amulet" "Amethyst Ring" "Citrine Amulet" "Conquest Lamellar" "Crystal Belt" "Divine Crown" "Giantslayer Helmet" "Haunted Bascinet" "Leviathan Gauntlets" "Leviathan Greaves" "Lich's Circlet" "Majestic Pelt" "Necrotic Armour" "Onyx Amulet" "Paladin Boots" "Paladin Gloves" "Phantom Boots" "Phantom Mitts" "Prismatic Ring" "Royal Plate" "Sacred Chainmail" "Sacrificial Garb" "Stygian Vise" "Syndicate's Garb" "Torturer's Mask" "Turquoise Amulet" "Twilight Regalia" "Two-Stone Ring" "Velour Boots" "Velour Gloves" "Vermillion Ring" "Warlock Boots" "Warlock Gloves" "Wyvernscale Boots" "Wyvernscale Gauntlets"
-	SetFontSize 45
-	SetTextColor 0 240 190 255
-	SetBorderColor 0 240 190 255
-	SetBackgroundColor 0 75 30 255
-	PlayAlertSound 3 300
-	PlayEffect Blue
-	MinimapIcon 0 Blue Diamond
+#Show # %D6 $type->gear->tiered $tier->t5r1 !exotics_t1
+#	UnidentifiedItemTier >= 5
+#	ItemLevel >= 68
+#	Rarity Rare
+#	BaseType == "Agate Amulet" "Amethyst Ring" "Citrine Amulet" "Conquest Lamellar" "Crystal Belt" "Divine Crown" "Giantslayer Helmet" "Haunted Bascinet" "Leviathan Gauntlets" "Leviathan Greaves" "Lich's Circlet" "Majestic Pelt" "Necrotic Armour" "Onyx Amulet" "Paladin Boots" "Paladin Gloves" "Phantom Boots" "Phantom Mitts" "Prismatic Ring" "Royal Plate" "Sacred Chainmail" "Sacrificial Garb" "Stygian Vise" "Syndicate's Garb" "Torturer's Mask" "Turquoise Amulet" "Twilight Regalia" "Two-Stone Ring" "Velour Boots" "Velour Gloves" "Vermillion Ring" "Warlock Boots" "Warlock Gloves" "Wyvernscale Boots" "Wyvernscale Gauntlets"
+#	SetFontSize 45
+#	SetTextColor 0 240 190 255
+#	SetBorderColor 0 240 190 255
+#	SetBackgroundColor 0 75 30 255
+#	PlayAlertSound 3 300
+#	PlayEffect Blue
+#	MinimapIcon 0 Blue Diamond
 
 #Show # %D5 $type->gear->tiered $tier->t4r1 !exotics_t1
 #	UnidentifiedItemTier >= 4
@@ -2660,33 +2660,33 @@ Show # %D8 $type->gear->memorystrand $tier->strandedveiled !exotics_t1
 	PlayEffect Blue
 	MinimapIcon 0 Blue Diamond
 
-Show # %D8 $type->gear->memorystrand $tier->t1high !exotics_t1
-	Mirrored False
-	Corrupted False
-	MemoryStrands >= 60
-	Rarity Normal Magic Rare
-	BaseType == "Agate Amulet" "Amethyst Ring" "Citrine Amulet" "Conquest Lamellar" "Crystal Belt" "Divine Crown" "Giantslayer Helmet" "Haunted Bascinet" "Leviathan Gauntlets" "Leviathan Greaves" "Lich's Circlet" "Majestic Pelt" "Necrotic Armour" "Onyx Amulet" "Paladin Boots" "Paladin Gloves" "Phantom Boots" "Phantom Mitts" "Prismatic Ring" "Royal Plate" "Sacred Chainmail" "Sacrificial Garb" "Stygian Vise" "Syndicate's Garb" "Torturer's Mask" "Turquoise Amulet" "Twilight Regalia" "Two-Stone Ring" "Velour Boots" "Velour Gloves" "Vermillion Ring" "Warlock Boots" "Warlock Gloves" "Wyvernscale Boots" "Wyvernscale Gauntlets"
-	SetFontSize 45
-	SetTextColor 0 240 190 255
-	SetBorderColor 0 240 190 255
-	SetBackgroundColor 0 75 30 255
-	PlayAlertSound 3 300
-	PlayEffect Blue
-	MinimapIcon 0 Blue Diamond
+#Show # %D8 $type->gear->memorystrand $tier->t1high !exotics_t1
+#	Mirrored False
+#	Corrupted False
+#	MemoryStrands >= 60
+#	Rarity Normal Magic Rare
+#	BaseType == "Agate Amulet" "Amethyst Ring" "Citrine Amulet" "Conquest Lamellar" "Crystal Belt" "Divine Crown" "Giantslayer Helmet" "Haunted Bascinet" "Leviathan Gauntlets" "Leviathan Greaves" "Lich's Circlet" "Majestic Pelt" "Necrotic Armour" "Onyx Amulet" "Paladin Boots" "Paladin Gloves" "Phantom Boots" "Phantom Mitts" "Prismatic Ring" "Royal Plate" "Sacred Chainmail" "Sacrificial Garb" "Stygian Vise" "Syndicate's Garb" "Torturer's Mask" "Turquoise Amulet" "Twilight Regalia" "Two-Stone Ring" "Velour Boots" "Velour Gloves" "Vermillion Ring" "Warlock Boots" "Warlock Gloves" "Wyvernscale Boots" "Wyvernscale Gauntlets"
+#	SetFontSize 45
+#	SetTextColor 0 240 190 255
+#	SetBorderColor 0 240 190 255
+#	SetBackgroundColor 0 75 30 255
+#	PlayAlertSound 3 300
+#	PlayEffect Blue
+#	MinimapIcon 0 Blue Diamond
 
-Show # %D6 $type->gear->memorystrand $tier->t1 !exotics_t2
-	Mirrored False
-	Corrupted False
-	MemoryStrands >= 15
-	Rarity Normal Magic Rare
-	BaseType == "Agate Amulet" "Amethyst Ring" "Citrine Amulet" "Conquest Lamellar" "Crystal Belt" "Divine Crown" "Giantslayer Helmet" "Haunted Bascinet" "Leviathan Gauntlets" "Leviathan Greaves" "Lich's Circlet" "Majestic Pelt" "Necrotic Armour" "Onyx Amulet" "Paladin Boots" "Paladin Gloves" "Phantom Boots" "Phantom Mitts" "Prismatic Ring" "Royal Plate" "Sacred Chainmail" "Sacrificial Garb" "Stygian Vise" "Syndicate's Garb" "Torturer's Mask" "Turquoise Amulet" "Twilight Regalia" "Two-Stone Ring" "Velour Boots" "Velour Gloves" "Vermillion Ring" "Warlock Boots" "Warlock Gloves" "Wyvernscale Boots" "Wyvernscale Gauntlets"
-	SetFontSize 45
-	SetTextColor 0 240 190 255
-	SetBorderColor 0 240 190 255
-	SetBackgroundColor 20 20 0 255
-	PlayAlertSound 3 300
-	PlayEffect Blue
-	MinimapIcon 1 Blue Diamond
+#Show # %D6 $type->gear->memorystrand $tier->t1 !exotics_t2
+#	Mirrored False
+#	Corrupted False
+#	MemoryStrands >= 15
+#	Rarity Normal Magic Rare
+#	BaseType == "Agate Amulet" "Amethyst Ring" "Citrine Amulet" "Conquest Lamellar" "Crystal Belt" "Divine Crown" "Giantslayer Helmet" "Haunted Bascinet" "Leviathan Gauntlets" "Leviathan Greaves" "Lich's Circlet" "Majestic Pelt" "Necrotic Armour" "Onyx Amulet" "Paladin Boots" "Paladin Gloves" "Phantom Boots" "Phantom Mitts" "Prismatic Ring" "Royal Plate" "Sacred Chainmail" "Sacrificial Garb" "Stygian Vise" "Syndicate's Garb" "Torturer's Mask" "Turquoise Amulet" "Twilight Regalia" "Two-Stone Ring" "Velour Boots" "Velour Gloves" "Vermillion Ring" "Warlock Boots" "Warlock Gloves" "Wyvernscale Boots" "Wyvernscale Gauntlets"
+#	SetFontSize 45
+#	SetTextColor 0 240 190 255
+#	SetBorderColor 0 240 190 255
+#	SetBackgroundColor 20 20 0 255
+#	PlayAlertSound 3 300
+#	PlayEffect Blue
+#	MinimapIcon 1 Blue Diamond
 
 #Show # %D5 $type->gear->memorystrand $tier->t2high !exotics_t2
 #	Mirrored False
@@ -6904,7 +6904,6 @@ Show # %H8 $type->fragments $tier->t2 !fragments_a
 
 ############## Bryant NV7 filter ########
 
-
 Hide # %HS5 $type->fragments $tier->t3 !fragments_b
 	Class == "Map Fragments" "Misc Map Items"
 	StackSize < 10
@@ -6923,35 +6922,8 @@ Hide # %HS5 $type->fragments $tier->t3 !fragments_b
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 180 0 255 255
 
-Show # %DS4 $type->currency->stackedsupplieshigh $tier->t1 !currency_d
-	StackSize >= 30
-	Class == "Stackable Currency"
-	BaseType == "Orb of Transmutation"
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 213 159 0 255
-
-Hide # %DS4 $type->currency->stackedsupplieshigh $tier->t1 !currency_d
-	StackSize < 29
-	Class == "Stackable Currency"
-	BaseType == "Orb of Transmutation"
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 213 159 0 255
-
-Show # %DS4 $type->currency->stackedsupplieslow $tier->t1 !currency_e
-	StackSize >= 10
-	Class == "Stackable Currency"
-	BaseType == "Orb of Augmentation"
-	SetFontSize 45
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 210 178 135 255
-
 Show # %DS4 $type->currency->stackedsuppliesportal $tier->t1 !currency_portalstack
-	StackSize >= 5
+	StackSize > 5
 	Class == "Stackable Currency"
 	BaseType == "Portal Scroll"
 	SetFontSize 45
@@ -6959,53 +6931,69 @@ Show # %DS4 $type->currency->stackedsuppliesportal $tier->t1 !currency_portalsta
 	SetBackgroundColor 5 8 40 255
 
 Show # %DS4 $type->currency->stackedsuppliesportal $tier->t1 !currency_portalstack
-	StackSize >= 3
+	StackSize > 5
 	Class == "Stackable Currency"
 	BaseType == "Vaal Orb"
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 210 178 135 255
-
-Hide # %D6 $type->currency->stackedsix $tier->t4 !currency_c
-	StackSize < 15
-	Class == "Stackable Currency"
-	BaseType == "Orb of Fusing"
 	SetFontSize 45
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
-	SetBackgroundColor 249 150 25 255
+	SetBackgroundColor 240 90 35 255
 	PlayAlertSound 2 300
-	PlayEffect White
-	MinimapIcon 2 White Circle
+	PlayEffect Yellow
+	MinimapIcon 1 Yellow Circle
 
 Hide # %H6 $type->currency $tier->t4chaos !currency_c
-	StackSize < 2
+	StackSize < 6
 	Class == "Stackable Currency"
-	BaseType == "Exalted Orb" 
+	BaseType == "Foulborn Orb of Augmentation" "Foulborn Regal Orb"
 
 Hide # %H6 $type->currency $tier->t4chaos !currency_c
-	StackSize < 2
+	StackSize < 5
 	Class == "Stackable Currency"
-	BaseType == "Chaos Orb" 
+	BaseType == "Chaos Orb"
 
 Hide # %H6 $type->currency $tier->t4chaos !currency_c
-	StackSize < 2
+	StackSize < 4
 	Class == "Stackable Currency"
-	BaseType ==  "Orb of Regret" 
+	BaseType ==  "Orb of Regret" "Orb of Scouring" "Greater Eldritch Ember"
 
 Hide # %H6 $type->currency $tier->t4chaos !currency_c
 	StackSize < 3
 	Class == "Stackable Currency"
-	BaseType ==  "Orb of Scouring" 
+	BaseType == "Exalted Orb" "Enkindling Orb"
 
 Hide # %H6 $type->currency $tier->t4chaos !currency_c
-	StackSize < 15
+	StackSize < 2
 	Class == "Stackable Currency"
-	BaseType ==  "Orb of Alteration" 
+	BaseType == "Gemcutter's Prism" "Chromatic Orb" 
+
+Hide # %D8 $type->currency->stackedsplintershigh $tier->t1 !currency_a
+	StackSize < 20
+	Class == "Stackable Currency"
+	BaseType == "Timeless Maraketh Splinter"
+
+Hide # %D8 $type->currency->stackedsplintershigh $tier->t1 !currency_a
+	StackSize < 30
+	Class == "Stackable Currency"
+	BaseType == "Timeless Templar Splinter"
+
+Hide # %D8 $type->currency->stackedsplintershigh $tier->t1 !currency_a
+	StackSize < 50
+	Class == "Stackable Currency"
+	BaseType == "Timeless Vaal Splinter" "Timeless Eternal Empire Splinter" "Timeless Karui Splinter"
+#
 
 Hide # %H6 $type->currency $tier->t4chaos !currency_c
 	Class == "Stackable Currency"
-	BaseType ==  "Instilling Orb" "Orb of Alchemy"
+	BaseType ==  "Instilling Orb" "Orb of Alchemy" "Orb of Alteration" "Orb of Fusing" "Orb of Augmentation"
+
+Hide # %H6 $type->currency $tier->t4chaos !currency_c
+	Class == "Stackable Currency"
+	BaseType ==  "Orb of Transmutation"
+
+Hide # %H6 $type->currency $tier->t4chaos !currency_c
+	Class == "Stackable Currency"
+	BaseType ==  "Imperial Enshrouding Crystal" "Templar Enshrouding Crystal" "Karui Enshrouding Crystal" "Vaal Enshrouding Crystal"
 
 #Instilling Orb #Orb of Alchemy
 
