@@ -6904,6 +6904,17 @@ Show # %H8 $type->fragments $tier->t2 !fragments_a
 
 ############## Bryant NV7 filter ########
 
+Show # %HS5 $type->fragments $tier->t3 !fragments_b
+	Class == "Map Fragments" "Misc Map Items"
+	BaseType == "Legion Thread" "Abyss Thread" "Bestiary Thread"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 180 0 255 255
+	PlayAlertSound 1 300
+	PlayEffect Purple
+	MinimapIcon 0 Purple Circle
+
 Hide # %HS5 $type->fragments $tier->t3 !fragments_b
 	Class == "Map Fragments" "Misc Map Items"
 	StackSize < 10
@@ -6916,7 +6927,7 @@ Hide # %HS5 $type->fragments $tier->t3 !fragments_b
 Hide # %HS5 $type->fragments $tier->t3 !fragments_b
 	Class == "Map Fragments" "Misc Map Items"
 	StackSize < 7
-	BaseType == "Ritual Thread" "Breach Thread"
+	BaseType == "Ritual Thread" "Breach Thread" "Ultimatum Thread"
 	SetFontSize 45
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
